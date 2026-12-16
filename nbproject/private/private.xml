@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/CafeManagementSystem/src/view/LoginFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/DashboardFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/MenuFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/AddItemFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/model/MenuItem.java</file>
+            <file>file:/D:/CafeManagementSystem/src/controller/MenuController.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/BillingFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/EditItemFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/view/OrdersFrame.java</file>
+            <file>file:/D:/CafeManagementSystem/src/model/CartItem.java</file>
+            <file>file:/D:/CafeManagementSystem/src/controller/CartController.java</file>
+            <file>file:/D:/CafeManagementSystem/src/controller/AuthController.java</file>
+        </group>
+    </open-files>
+</project-private>
